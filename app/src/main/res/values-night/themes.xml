@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: CustomOS
+     SPDX-License-Identifier: Apache-2.0
+-->
+<resources>
+    <style name="Theme.Glimpse" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="android:colorBackground">#000000</item>
+        <item name="android:windowBackground">#000000</item>
+        <item name="colorSurface">#000000</item>
+        <item name="colorSurfaceContainer">#0F0F0F</item>
+        <item name="android:windowLayoutInDisplayCutoutMode">always</item>
+        <item name="dialogCornerRadius">28dp</item>
+        <item name="windowActionModeOverlay">true</item>
+    </style>
+</resources>
