@@ -8,7 +8,9 @@
         <item name="android:colorBackground">#000000</item>
         <item name="android:windowBackground">#000000</item>
         <item name="colorSurface">#000000</item>
-        <item name="colorSurfaceContainer">#0F0F0F</item>
+        <item name="colorSurfaceContainer">#101216</item>
+        <item name="colorSurfaceContainerHigh">#171A21</item>
+        <item name="colorSurfaceVariant">#15181F</item>
         <item name="android:windowLayoutInDisplayCutoutMode">always</item>
         <item name="dialogCornerRadius">28dp</item>
         <item name="windowActionModeOverlay">true</item>
