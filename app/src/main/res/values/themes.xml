@@ -5,7 +5,7 @@
 -->
 <resources>
     <!-- Base application theme -->
-    <style name="Theme.Glimpse" parent="Theme.Material3.DayNight.NoActionBar">
+    <style name="Theme.Glimpse" parent="Theme.Material3Expressive.DynamicColors.DayNight.NoActionBar">
         <item name="android:windowLayoutInDisplayCutoutMode">always</item>
         <item name="dialogCornerRadius">28dp</item>
         <item name="windowActionModeOverlay">true</item>
